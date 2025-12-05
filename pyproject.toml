@@ -1,7 +1,7 @@
 [project]
-name = "my-first-model"
+name = "hello-machine-learning"
 version = "0.1.0"
-description = "Add your description here"
+description = "The Hello World of Machine Learning - A simple flower classifier to learn ML fundamentals"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

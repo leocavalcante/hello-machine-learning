@@ -22,8 +22,8 @@ Perfect for beginners who want to understand:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/my-first-model.git
-cd my-first-model
+git clone https://github.com/your-username/hello-machine-learning.git
+cd hello-machine-learning
 
 # Install dependencies with uv
 uv sync
@@ -69,7 +69,7 @@ The tree shows the actual rules the model learned — like "if petal width ≤ 0
 ## Project Structure
 
 ```
-my-first-model/
+hello-machine-learning/
 ├── my_first_model.py    # Main script with detailed explanations
 ├── visualize_tree.py    # Generate decision tree visualization
 ├── decision_tree.png    # Output visualization
